@@ -1,0 +1,118 @@
+body {
+    font-family: 'Arial', sans-serif;
+}
+
+.navbar{
+    height: 70px;
+    background-color: rgba(91, 23, 14, 0.87);
+}
+
+ul li{
+    font-size: 20px;
+    padding-right: 20px;
+}
+
+.hero {
+    background: url('images/hero.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dropdown-menu{
+    background-color: rgba(207, 192, 192, 0.844);
+}
+
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bolder;
+}
+
+.heading{
+    background-color: rgba(72, 15, 13, 0.544);
+    padding: 30px 30px;
+    color: #fff;
+    border-radius: 30px;
+    font-size: 24px;
+    font-weight: bolder;
+}
+
+.btn{
+    background-color: rgba(255, 33, 9, 0.786);
+    font-size:18px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.btn:hover{
+    background-color: rgba(101, 32, 14, 0.716);
+}
+
+.marquee-container {
+    overflow: hidden;
+    white-space: nowrap;
+    box-sizing: border-box;
+    background: #51060616;
+    padding: 10px 0;
+}
+
+.marquee-text {
+    display: inline -block;
+    padding-left: 100%;
+    animation: scroll 15s linear infinite;
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+@keyframes scroll {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-100%); }
+}
+
+.card img {
+    height: 500px;
+    object-fit: cover;
+}
+
+.card{
+    transition: transform 0.3s ease-in-out;
+
+}
+
+.card:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+    background-color: rgba(231, 234, 231, 0.886);
+}
+
+
+/* Contact Form */
+#contact .form-control {
+    border-radius: 10px;
+}
+
+footer{
+    background-color: rgba(91, 23, 14, 0.87);
+    margin-top: 20px;
+}
+
+@media (max-width: 991.98px) {  /* Bootstrap's lg breakpoint */
+    .navbar-collapse {
+        background-color: rgba(70, 10, 10, 0.782); /* semi-transparent dark background */
+        padding: 15px;
+        border-radius: 0 0 10px 10px;
+    }
+
+    .navbar-nav .nav-link {
+        color: #fff !important;
+    }
+
+    .navbar-nav .dropdown-menu {
+      background-color: #fff; /* Keep dropdown white for readability */
+    }
+}
