@@ -54,3 +54,11 @@ A modern fashion e-commerce website built using HTML, CSS, Bootstrap and JavaScr
 
 
 
+
+
+\## Live Demo
+
+https://gayatrik0617.github.io/TrendyWear/
+
+
+
